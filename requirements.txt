@@ -1,0 +1,8 @@
+flask
+flask-wtf
+flask-bcrypt
+flask-session
+sshtunnel
+mysql-connector
+email-validator
+cachelib
